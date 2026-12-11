@@ -1,0 +1,372 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav id="navbar" class="hidden">
+<header><a class="nav-link" href="#Introduction_to_Boolean_Algebra">Introduction to Boolean Algebra</a></header>
+<ul>
+<li class="Set-Theory">
+<a class="nav-link" href="#Introduction_to_Set_Theory">Introduction to Set Theory</a>
+</ul>
+<ul>
+<li class="sub-link">
+<a class="nav-link" href="#Subsets">Subsets</a>
+</li>
+<li class="sub-link">
+<a class="nav-link" href="#Set_Operators">Set Operators</a>
+<ul>
+<li class="sub-sub-link">
+<a class="nav-link" href="#Union">Union</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#Intersection">Intersection</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#Complement">Complement</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#Difference_of_Sets">Difference of Sets</a>
+</li>
+</ul>
+</li>
+<li class="sub-link">
+<a class="nav-link" href="#Size_or_Cardinality_of_a_Set">Size or Cardinality of a Set</a>
+</li>
+<ul><li class="sub-link">
+<a class="nav-link" href="#Finite_and_Infinite_Sets">Finite and Infinite Sets</a>
+</li>
+</ul>
+<li class="sub-link">
+<a class="nav-link" href="#Set_Algebra">Set Algebra</a>
+<ul>
+<li class="sub-sub-link">
+<a class="nav-link" href="#The_Commutative_Property">The Commutative Property</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#The_Associative_Property">The Associative Property</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#The_Distributive_Law">The Distributive Law</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#De_morgan's_Laws">De Morgan's Laws</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<ul><li class="boolean-algebra">
+<a class="nav-link" href="#Boolean_Algebra">Boolean Algebra</a>
+</ul><ul>
+<li class="sub-sub-link">
+<a class="nav-link" href="#The_Truth_Table">The Truth Table</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#Boolean_Arithmetic">Boolean Arithmetic</a>
+<ul>
+<li class="sub-sub-link">
+<a class="nav-link" href="#OR_Gate">OR Gate</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#AND_Gate">AND Gate</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#NOT_Gate">NOT Gate</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#XOR_Gate">XOR Gate</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#NOR_Gate">NOR Gate</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#NAND_Gate">NAND Gate</a>
+</li>
+<li class="sub-sub-link">
+<a class="nav-link" href="#XNOR_Gate">XNOR Gate</a>
+</li>
+</ul>
+</li>
+<!--<a class="nav-link"></a>-->
+</ul>
+</li>
+</nav>
+<main id="main-doc">
+<section class="main-section first" id="Introduction_to_Boolean_Algebra">
+<header>Introduction to Boolean Algebra</header>
+<p class="intro">Boolean Algebra and logic gates are the building blocks of digital systems.</p>
+</section>
+<section class="main-section second" id="Introduction_to_Set_Theory" class="scroll-anchor">
+<header>Introduction to Set Theory</header>
+<p>A set is a collection of objects called elements or members. To denote a set, use curly braces and separate the elements with commas. For example, A={1, 2, 3} is a set A containing 1, 2, and 3.<br /><br />
+Sets are unordered collections of objects, so the order in which you write the elements doesn't matter. This means that {1, 2, 3} is the sames set as {2, 3, 1}. Additionally, repeating objects like {1, 1} is the same as {1}.<br /><br />
+In mathematical notation, capital letters are used to denote a set, and lowercase letters are used for the objects. Graphically, sets are represented using Venn diagrams.</p>
+<p>To show that object a belong to set A, we use the sign ∈. For example, you'd read a∈A as a is an element of A, or a is in A. To say that b isn't an element of A, use the symbol &#8713;. B &#8713; A.</p>
+<p>A <i>unique set</i> is the set with no elements, called the <strong>empty set</strong>, denoted as ø or {}. There are also <strong>signleton sets</strong>, which means they only have one element, and <strong>universal sets</strong>, which have all the elements of the reference framework.</p>
+<code></code>
+<li></li>
+<section class="main-section second" id="Subsets" class="scroll-anchor">
+<header>Subsets</header>
+<p>Set A is a subset of set B if all elements of A are also in B, but not all elements that are in B are in A. This is denoted as A⊂B. If there is at least one element that is in set A but not in set B, A is not a subset of B -> A⊄B. Two sets A and B are equal if and only if every element of A is an element of B, and every element of B is an element of A</p>
+<code>A=B if and only if A⊂B and B⊂A</code><br /><br />
+</section>
+</section>
+<section class="main-section second" id="Set_Operators" class="scroll-anchor">
+<header>Set Operators</header>
+<p>There are four basic set operators:
+<ul class="operators">
+<li>Union</li>
+<li>Intersection</li>
+<li>Difference</li>
+<li>Complement</li>
+</ul></p>
+<section class="main-section third" id="Union" class="scroll-anchor">
+<header>Union</header>
+<p>The union of sets A and B is a set comprising of elements belonging to A, B, or both sets.</p>
+<code>A ∪ B={ x ∈ A or x ∈ B}</code>
+</section>
+<br />
+<section class="main-section third" id="Intersection" class="scroll-anchor">
+<header>Intersection</header>
+<p>The intersection of sets A and B is the set of all elements which are common to both A and B.</p>
+<code>A ∩ B = {x : x ∈ A and x ∈ B}</code>
+</section>
+<br />
+<section class="main-section third" id="Complement" class="scroll-anchor">
+<header>Complement</header>
+<p>If universal set (U) is having a subset A then the complement of a set A which is represented as A' contains the elements other than the elements of set A. i.e., A' includes the elements of the universal set but not the elements of set A.</p>
+<code>A' = {x ∈ U : x ∉ A}.</code>
+</section>
+<br />
+<section class="main-section third" id="Difference_of_Sets" class="scroll-anchor">
+<header>Difference of Sets</header>
+<p>The difference of sets is the operation defined on sets; it is a way to find elements which is present in one set but not in the other. It is also called the set-theoretic difference or complement of one set relative to another.
+<code>A– D = {x / x ∈ A and x ∉ D}: removing elements of A ∩ D from set A.</code>
+<br /><br />OR<br /><br />
+<code>D – A = {x / x ∈ D and x ∉ A}: removing elements of D ∩ A from set D.</code>    
+</section>
+<br /></p>
+</section>
+</section>
+<!--<section class="main-section">
+<header id=""></header>
+<p></p>
+<p></p>
+<code></code>
+<li></li>-->
+<section class="main-section second" id="Size_or_Cardinality_of_a_Set" class="scroll-anchor">
+<header>Size or Cardinality of a Set</header>
+<p>The number of elements in the set or a measure of its size is known as the cardinality of a set.
+<br />
+<p>It can be finite or infinite.<br />
+It is denoted by: |A| or card(A)<br />
+For example, the set {1, 2, 3, 4, 5} has a cardinality of 5.</p>
+<section class="main-section third" id="Finite_and_Infinite_Sets" class="scroll-anchor">
+<header>Finite and Infinite Sets</header>
+<p>Cardinality of a finite set refers to the number of elements in the set. If a set S is finite, its cardinality is simply the count of distinct elements within the set.
+<br />
+The total number in the set is known as the cardinality of a power set.
+<br />
+For example: <code>If A = {1, 2, 3, 4, 5}, then |A| = 5.</code></p>
+<code>A' = {x ∈ U : x ∉ A}.</code>
+<p>A set is countably infinite if its elements can be put into a one-to-one correspondence with the natural numbers N = {1, 2, 3, . . . }. This means that you can list the elements of the set in a sequence (even if the sequence goes on forever).
+<br />
+The cardinality of a countably infinite set is denoted by ℵ0.
+<br />
+Examples:
+<br />
+Natural Numbers: The set of natural numbers N={1, 2, 3, . . .} is countably infinite.
+Integers: The set of integers Z={. . . ,−2, −1, 0, 1, 2, . . . } is countably infinite because you can list them in a sequence like 0, 1, −1, 2, −2, . . . 
+Rational Numbers: The set of rational numbers Q = {a/b ∣ a,b ∈ Z, b ≠ 0} is countably infinite, though it's less obvious. The rationals can be arranged in a sequence by arranging fractions by their sum of numerator and denominator.</p>
+</section>
+</section>
+<section class="main-section second" class="scroll-anchor" id="Set_Algebra">
+<header>Set Algebra</header>
+<p>The algebra of sets is the study of properties and laws such as idempotent laws, identity laws, boundedness laws, distributive laws, De Morgan's laws, and laws of complementation. 
+<br /><br />
+These properties focus on relationships between sets using operations like union, intersection, difference, and complement. The algebra of sets provides a framework to analyse and manipulate sets logically, similar to arithmetic operations with numbers.</p></section>
+<section class="main-section third" class="scroll-anchor" id="The_Commutative_Property">
+<header>The Commutative Property</header>
+<p>The commutative property of sets refers to the property of the union and intersection operations on sets, which states that the order in which the sets are arranged does not affect the result of the operation. This property can be mathematically represented as follows:
+<br /><br />
+For any two sets A and B:
+<br /><br />
+<code>Union: A ∪ B = B ∪ A</code>
+<br /><br />
+<code>Intersection: A ∩ B = B ∩ A</code>
+</p>
+</section>
+<section class="main-section third" class="scroll-anchor" id="The_Associative_Property">
+<header>The Associative Property</header>
+<p>The associative property in the context of sets refers to the way in which sets are grouped in operations such as union and intersection. This property states that the way in which sets are grouped does not change the final result of the operation.
+<br /><br />
+For any two sets A and B:
+<br /><br />
+<code>Union: (A ∪ B) ∪ C = A ∪ (B ∪ C)</code>
+<br /><br />
+<code>Intersection: (A ∩ B) ∩ C = A ∩ (B ∩ C)</code>
+</p>
+</section>
+<section class="main-section third" class="scroll-anchor" id="The_Distributive_Law">
+<header>The Distributive Law</header>
+<p>The distributive property in set theory is a fundamental property of set operations, specifically union and intersection. It states that for any three sets:
+<br /><br />
+<code>Union: A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)</code>
+<br /><br />
+<code>Intersection: A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)</code>
+</p>
+</section>
+<br /><br />
+<section class="main-section third" class="scroll-anchor" id="De_morgan's_Laws">
+<header>De Morgan's Laws</header>
+<p>De Morgan's Laws are fundamental rules in Boolean algebra that describe how negation (complement) interacts with AND and OR operations. They are used to simplify Boolean expressions and logic circuits.
+<br /><br />
+They describe the relationship between complement, AND, and OR operations.<br /><br />
+They simplify Boolean expressions and logic circuits.
+<br /><br />
+<code>Union: (A ∪ B)' = A' ∩ B'</code>
+<br /><br />
+<code>Intersection: (A ∩ B)' = A' ∪ B'</code>
+</p>
+</section>
+<section class="main-section first" class="scroll-anchor" id="Boolean_Algebra">
+<header>Boolean Algebra</header>
+<p>1 (true/on) or 0 (false/off). Introduced by George Boole, it forms the mathematical foundation for digital electronics, computer logic, and programming conditions.</p>
+</section>
+<section class="main-section third" class="scroll-anchor second" id="The_Truth_Table">
+<header>The Truth Table</header>
+<p>The truth table is a systematic representation of all truth values of a logical expression. It consists of all the inputs and gives the required output. It takes a combination of inputs to get the desired output. Truth tables are mainly used in Boolean algebra so, a variable can take two values 0 or 1.<br /><br />
+The truth table is primarily used in digital circuits where it is used to validate the output generated from the various input combinations of the logical expressions. It is also used in mathematics and other fields which use Boolean logic and digital logic.</p>
+</section>
+<section class="main-section third" class="scroll-anchor second" id="Boolean_Arithmetic">
+<header>Boolean Arithmetic</header>
+<p>Remember that in the world of Boolean algebra, there are only two possible values for any quantity and for any arithmetic operation: 1 or 0.<br /><br />
+There is no such thing as "2" within the scope of Boolean values. Since the sum "1 + 1" certainly isn't 0, it must be 1 by process of elimination.<br /><br />
+It does not matter how many or few terms we add together, either. Consider the following sums:</p>
+<figure>
+<img src="https://www.allaboutcircuits.com/uploads/articles/boolean-algebra-calculation.jpg" alt="boolean-arithmetic-example" />
+<figcaption>
+from allaboutcircuits.com
+</figcaption>
+</figure>
+<section class="main-section third" class="scroll-anchor" id="OR_Gate">
+<header>OR Gate</header>
+<p>Disjunction (OR) Operation
+<br /><br />
+Using the OR operation satisfies the condition if any value of the individual variables is true; it only gives a negative result if both the values are false. This can be understood as,</p>
+<code>If A = True, B = True, then A + B = True</code>
+<code>If A = True, B = False, Or A = false, B = True, then A + B = True</code>
+<code>If A = False, B = False, then A + B = False</code>
+<figure>
+<img src="https://www.allaboutcircuits.com/uploads/articles/logical-function-of-OR-gate.jpg" alt="or-gate" />
+<img src="https://www.allaboutcircuits.com/uploads/articles/logical-function-of-OR-gate1.jpg" alt="or-gate" />
+<img src="https://www.allaboutcircuits.com/uploads/articles/logical-function-of-OR-gate2.jpg" alt="or-gate" />
+<img src="https://www.allaboutcircuits.com/uploads/articles/logical-function-of-OR-gate3.jpg" alt="or-gate" />
+<figcaption>
+from allaboutcircuits.com
+</figcaption>
+</figure>
+</section>
+<section class="main-section third" class="scroll-anchor" id="AND_Gate">
+<header>AND Gate</header>
+<p>Conjunction or AND Operation
+<figure>
+<img src="https://www.allaboutcircuits.com/uploads/articles/multiplication-boolean-algebra.jpg" alt="or-gate" />
+<figcaption>
+from allaboutcircuits.com
+</figcaption>
+</figure>
+<br /><br />
+Using the AND operation satisfies the condition if both the values of the individual variables are true, and if any of the values is false, then this operation gives a negative result. This can be understood as,
+<br /><br />
+<code>If A = True, B = True, then A . B = True</code>
+<code>If A = True, B = False, Or A = false, B = True, then A . B = False</code>
+<code>If A = False, B = False, then A . B = False</p></code>
+<figure>
+<img src="https://www.allaboutcircuits.com/uploads/articles/truth-table-for-AND-gate.jpg" alt="and-gate" />
+<img src="https://www.allaboutcircuits.com/uploads/articles/truth-table-for-AND-gate1.jpg" alt="and-gate" />
+<img src="https://www.allaboutcircuits.com/uploads/articles/truth-table-for-AND-gate2.jpg" alt="and-gate" />
+<img src="https://www.allaboutcircuits.com/uploads/articles/truth-table-for-AND-gate3.jpg" alt="and-gate" />
+<figcaption>
+from allaboutcircuits.com
+</figcaption>
+</figure>
+
+</section>
+
+<section class="main-section third" class="scroll-anchor" id="NOT_Gate">
+<header>NOT Gate</header>
+<p>Negation or NOT Operation
+<br /><br />
+Using the NOT operation reverse the value of the Boolean variable from 0 to 1 or vice-versa. This can be understood as:
+</p>
+<code>If A = 1, then using NOT operation we have (A)' = 0</code>
+<code>If A = 0, then using the NOT operation we have (A)' = 1</code>
+<p>We also represent the negation operation as ~A, i.e. if A = 1, ~A = 0</p>
+<figure>
+<img src="https://www.allaboutcircuits.com/uploads/articles/boolean-complementation-NOT-gate.jpg" alt="not-gate" />
+<img src="https://www.allaboutcircuits.com/uploads/articles/boolean-complementation-NOT-gate1.jpg" alt="not-gate" />
+<figcaption>
+from allaboutcircuits.com
+</figcaption>
+</figure>
+
+</section>
+
+<section class="main-section third" class="scroll-anchor" id="XOR_Gate">
+<header>XOR Gate</header>
+<p>"XOR" an abbreviation for "Exclusively-OR." The simplest XOR gate is a two-input digital circuit that outputs a logical "1" if the two input values differ, i.e., its output is a logical "1" if either of its inputs are 1, but not at the same time (exclusively). The symbol and truth table for an XOR is shown in Figure 1. The Boolean expression for a two-input XOR gate, with inputs A and B and output X:</p>
+<figure>
+<img src="https://www.analog.com/en/_/media/analog/en/design-center/glossary/xor-gate-symbol.jpg" alt="xor-gate" />
+<figcaption>from analog.com</figcaption>
+</figure>
+</section>
+
+<section class="main-section third" class="scroll-anchor" id="NOR_Gate">
+<header>NOR Gate</header>
+<p>NOR gate performs NOR(NOT OR) operation between two or more binary inputs and gives output binary signal. This is a combination of OR gate and NOT gate. It gives the output high(1) only when all of its inputs are low(0). In simple words we can say that NOR gate is the opposite (inverted) of OR Gate. It is also known as the Universal Gate because it can be used to implement other basic logic gates like AND, OR, and NOT gate by connecting NOR gates in specific configurations.
+<br /><br />
+The Boolean expression for the NOR gate is the complement of logical multiplication of inputs which is given(denoted) by plus sign as</p>
+<code>O  =  (A + B)'</code>
+<figure>
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20241023113504535784/image.png" alt="nor-gate" />
+<figcaption>from geeksforgeeks.com</figcaption>
+</figure>
+</section>
+
+
+<section class="main-section third" class="scroll-anchor" id="NAND_Gate">
+<header>NAND Gate</header>
+<p>NAND Gate is the special type of logic gate which is also known as the Universal Gate, because it can be used to implement other basic logic gates like AND, OR, and NOT. It performs NAND(NOT AND) operation between two or more binary inputs and gives output binary signal. This is a combination of AND gate and NOT gate. It gives the output low(0) only when all of its inputs are high(1). In simple words we can say that NAND gate is the opposite (inverted) of AND Gate.
+<br /><br />
+The Boolean expression for the NAND Gate is the complement of logical multiplication of inputs denoted by a full stop. Suppose we have two inputs, A and B and the output is called X, then the expression is</p>
+<code>X = (A . B)'</code>
+<figure>
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20241106120427458505/2-Input-NAND-Gate-X.png" alt="nand-gate" />
+<figcaption>from geeksforgeeks.com</figcaption>
+</figure>
+</section>
+
+<section class="main-section third" class="scroll-anchor" id="XNOR_Gate">
+<header>XNOR Gate</header>
+<p>The XNOR gate is a logic gate that performs an exclusive NOR operation. The output of the XNOR gate is logic 1 when both the inputs are logic 1 or logic 0. In other words, the output of the XNOR gate is logic 1 when both the inputs are the same(either both true or both false). For different inputs, the output of the XNOR gate is logic 0. Hence, the XNOR gate is used to implement similarity checker circuits. It is also known as the material biconditional. This logic gate is denoted by this sign "⊙".
+<br /><br />
+We can design an XNOR gate by combining two logic gates namely, the XOR gate and the NOT gate. Hence, we can state that</p>
+<code>XNOR Gate = XOR Gate + NOT Gate</code>
+<figure>
+<img src="https://media.geeksforgeeks.org/wp-content/uploads/20250327125239557920/XNOR.jpg" alt="xnor-gate" />
+<figcaption>from geeksforgeeks.com</figcaption>
+</figure>
+</section>
+
+
+</section>
+<!--<p></p>
+<li></li>
+</section> -->
+
+</main>
+</body>
+</html>
